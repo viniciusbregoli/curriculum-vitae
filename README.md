@@ -1,12 +1,10 @@
-# CV / Curriculum Vitae
+# Curriculum vitae
 
-LaTeX source files for my CV in multiple languages.
-
-## Files
-
-- `cv_en.tex` - English version
-- `cv_pt.tex` - Portuguese (BR) version
-- `cv_de.tex` - German version
+| Language | Read the CV | LaTeX source |
+| --- | --- | --- |
+| English | [English PDF](cv_en.pdf) | [cv_en.tex](cv_en.tex) |
+| Português (Brasil) | [PDF em português](cv_pt.pdf) | [cv_pt.tex](cv_pt.tex) |
+| Deutsch | [Deutsche PDF](cv_de.pdf) | [cv_de.tex](cv_de.tex) |
 
 ## Requirements
 
@@ -25,7 +23,7 @@ sudo apt install texlive-latex-base texlive-latex-recommended texlive-fonts-reco
 
 ## Building
 
-Compile a single version:
+Run the command for the language you want.
 ```bash
 pdflatex cv_en.tex
 pdflatex cv_pt.tex
